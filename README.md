@@ -1,44 +1,39 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=SelimhanAs&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Developer%20%E2%80%A2%20Web%20Apps%20%E2%80%A2%20Strategy%20Games%20%E2%80%A2%20Automation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:1e3a8a,100:06b6d4&height=190&section=header&text=SelimhanAs&fontSize=52&fontColor=f8fafc&fontAlignY=38&animation=twinkling" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=selimhan+%2F+web+apps+%26+games;building+pax-anatolia+%26+python+bots;typescript+%C2%B7+python+%C2%B7+javascript" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Automation-06b6d4?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Building-Interactive%20Projects-1e3a8a?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge&logo=git&logoColor=white" />
+  I make browser strategy games, web stuff, and Python bots.
 </p>
 
----
+<br />
 
-### 👋 About Me
-
-Hi, I'm **Selimhan** (`SelimhanAs`) — a developer building modern web applications, browser-based strategy games, and Python automation tools.
-
-- 🔭 Currently building interactive web experiences & smart automation bots
-- 💡 Interested in clean UI/UX, game mechanics, and practical tooling
-- ⚡ Focused on shipping fast, lightweight, and modern software
-
----
-
-### 🛠️ Tech Stack
+### Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,nodejs,git,github,vscode&theme=dark" />
 </div>
 
----
+<br />
 
-### 🚀 Featured Projects
+### Projects
 
-| Project | Description | Tech |
+| Project | What it does | Stack |
 | :--- | :--- | :---: |
-| 🏛️ [**Pax-Anatolia**](https://github.com/Selimhan-cmyk/Pax-Anatolia) | Browser-based grand strategy in Anatolia — 81 provinces, empires, historical scenarios & multiplayer in a single HTML file. | `HTML` `JS` |
-| 🤖 [**Turkey-Discount-bot**](https://github.com/Selimhan-cmyk/Turkey-Discount-bot) | Automated discount & deal tracking bot built with Python. | `Python` |
-| ⚡ [**Tulparos**](https://github.com/Selimhan-cmyk/Tulparos) | Experimental system & web project. | `Web` |
+| [**Pax-Anatolia**](https://github.com/Selimhan-cmyk/Pax-Anatolia) | Grand strategy game in the browser. 81 provinces, historical scenarios, multiplayer, all packed into one HTML file. | `HTML` `JS` |
+| [**Turkey-Discount-bot**](https://github.com/Selimhan-cmyk/Turkey-Discount-bot) | Python bot that watches for deals and price drops in Turkey. | `Python` |
 
----
+<br />
 
-### 📊 GitHub Stats
+### Activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Selimhan-cmyk&theme=tokyonight" width="100%" />
+</div>
 
 <div align="center">
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Selimhan-cmyk&theme=tokyonight" />
@@ -50,5 +45,5 @@ Hi, I'm **Selimhan** (`SelimhanAs`) — a developer building modern web applicat
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0b1120&height=95&section=footer&animation=twinkling" width="100%" />
 </div>
